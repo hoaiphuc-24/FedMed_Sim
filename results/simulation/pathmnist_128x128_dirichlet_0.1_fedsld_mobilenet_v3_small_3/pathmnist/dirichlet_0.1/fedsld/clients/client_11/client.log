@@ -1,0 +1,1430 @@
+[Client 11] Loading partition from data/partitions/partition_pathmnist_dirichlet_0.1_localtest_seed44_clients12.json
+[Client 11] Augmentation: augment=False, crop=False, flip=False
+[Client 11] Assigned 4915 training samples
+[Client 11] Using local test partition: 585 samples
+[Client 11] [Ping] Init (init) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] Initialized on cuda (pc) | IPv4: 10.20.104.192 | train_samples=4915 | img_size=128x128 | Optimizer: SGD | LR Mode: fixed (Initial LR: 0.01)
+[Client 11] Connecting to 127.0.0.1:35981...
+[93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_numpy_client() is deprecated. 
+	Instead, use `flwr.client.start_client()` by ensuring you first call the `.to_client()` method as shown below: 
+	flwr.client.start_client(
+		server_address='<IP>:<PORT>',
+		client=FlowerClient().to_client(), # <-- where FlowerClient is of type flwr.client.NumPyClient object
+	)
+	Using `start_numpy_client()` is deprecated.
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+[93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+
+		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+
+	To view all available options, run:
+
+		$ flower-supernode --help
+
+	Using `start_client()` is deprecated.
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 36c228c6-8713-4e02-bcc6-7ce5bc0aebac
+[CLIENT_SESSION_START] {"client_id": 11, "server_round": 1, "resumed": false}
+[Client 11] Round 1: Fixed LR = 0.010000
+[Client 11] [Ping] Round 1 (fit) -> 127.0.0.1:35981 | Latency: 0.07 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.7827 Acc=0.6796 | 5.00s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.2010 Acc=0.8079 | 3.87s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.1106 Acc=0.8816 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0939 Acc=0.8877 | 3.25s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0640 Acc=0.9066 | 3.03s
+[Client 11] fit done | Round 1 | IPv4: 10.20.104.192 | loss=0.0640 acc=0.9066 | round_time=18.70s | avg_epoch=3.74s | weights=6012.7KB | ping=0.07ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 12250518-8166-4d27-9d90-dca5ea687d38
+[Client 11] [Ping] Round 1 (evaluate) -> 127.0.0.1:35981 | Latency: 0.08 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 0.68% (Round 1) -> Saved best_model.pth
+[Client 11] evaluate | Round 1 | loss=2.2141 acc=0.0068 | ping=0.08ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message eb38bfea-74d8-45ee-b74b-8693d72a18aa
+[Client 11] Round 2: Fixed LR = 0.010000
+[Client 11] [Ping] Round 2 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.4985 Acc=0.7687 | 4.24s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.1417 Acc=0.8873 | 3.85s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0983 Acc=0.9123 | 3.51s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0633 Acc=0.9386 | 3.42s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0443 Acc=0.9526 | 3.17s
+[Client 11] fit done | Round 2 | IPv4: 10.20.104.192 | loss=0.0443 acc=0.9526 | round_time=18.20s | avg_epoch=3.64s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message c8a2f9a2-46be-4582-bf09-8b810b83f343
+[Client 11] [Ping] Round 2 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 3.76% (Round 2) -> Saved best_model.pth
+[Client 11] evaluate | Round 2 | loss=2.0960 acc=0.0376 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 75bf605a-0a3e-4e9e-b6b6-55c07405d53a
+[Client 11] Round 3: Fixed LR = 0.010000
+[Client 11] [Ping] Round 3 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.3681 Acc=0.8442 | 4.14s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.1104 Acc=0.9180 | 3.96s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0788 Acc=0.9394 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0633 Acc=0.9434 | 3.32s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0622 Acc=0.9495 | 3.09s
+[Client 11] fit done | Round 3 | IPv4: 10.20.104.192 | loss=0.0622 acc=0.9495 | round_time=18.06s | avg_epoch=3.61s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message c52bc826-9170-4a1a-8237-fc46fc355c8a
+[Client 11] [Ping] Round 3 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 25.47% (Round 3) -> Saved best_model.pth
+[Client 11] evaluate | Round 3 | loss=1.9018 acc=0.2547 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message d0a9036d-beb2-49bc-afd3-886c19cba24b
+[Client 11] Round 4: Fixed LR = 0.010000
+[Client 11] [Ping] Round 4 (fit) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.2922 Acc=0.8671 | 3.95s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0857 Acc=0.9345 | 3.90s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0650 Acc=0.9463 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0721 Acc=0.9457 | 3.36s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0400 Acc=0.9620 | 3.15s
+[Client 11] fit done | Round 4 | IPv4: 10.20.104.192 | loss=0.0400 acc=0.9620 | round_time=17.94s | avg_epoch=3.59s | weights=6012.7KB | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 50e78c06-47a8-495a-af1a-5200bd9f3bfc
+[Client 11] [Ping] Round 4 (evaluate) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 25.64% (Round 4) -> Saved best_model.pth
+[Client 11] evaluate | Round 4 | loss=1.7044 acc=0.2564 | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message e757b678-7bd7-4ba7-b112-c6884b9dc9d7
+[Client 11] Round 5: Fixed LR = 0.010000
+[Client 11] [Ping] Round 5 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.2398 Acc=0.8897 | 4.40s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0775 Acc=0.9438 | 3.70s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0458 Acc=0.9597 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0406 Acc=0.9611 | 3.22s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0403 Acc=0.9658 | 3.17s
+[Client 11] fit done | Round 5 | IPv4: 10.20.104.192 | loss=0.0403 acc=0.9658 | round_time=18.05s | avg_epoch=3.61s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message eddab93e-de85-42be-9eb6-c401882be2f9
+[Client 11] [Ping] Round 5 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 31.28% (Round 5) -> Saved best_model.pth
+[Client 11] evaluate | Round 5 | loss=1.5337 acc=0.3128 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 3bcc0972-4398-4498-9e34-b8a83db0cd1b
+[Client 11] Round 6: Fixed LR = 0.010000
+[Client 11] [Ping] Round 6 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.2025 Acc=0.9066 | 4.19s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0765 Acc=0.9493 | 3.78s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0422 Acc=0.9587 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0502 Acc=0.9593 | 3.33s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0331 Acc=0.9674 | 3.17s
+[Client 11] fit done | Round 6 | IPv4: 10.20.104.192 | loss=0.0331 acc=0.9674 | round_time=18.02s | avg_epoch=3.60s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 8b39f024-3eea-42b4-9d35-ab4984aeb36c
+[Client 11] [Ping] Round 6 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 6 | loss=1.8180 acc=0.1368 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message fbbad4e1-0a16-4245-b8e8-ba7f514e3b37
+[Client 11] Round 7: Fixed LR = 0.010000
+[Client 11] [Ping] Round 7 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1997 Acc=0.9050 | 4.49s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0595 Acc=0.9556 | 3.60s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0409 Acc=0.9626 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0243 Acc=0.9721 | 3.40s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0258 Acc=0.9703 | 3.18s
+[Client 11] fit done | Round 7 | IPv4: 10.20.104.192 | loss=0.0258 acc=0.9703 | round_time=18.20s | avg_epoch=3.64s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 9ed1af97-9a58-4561-a6ba-15f990e46b5d
+[Client 11] [Ping] Round 7 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 49.23% (Round 7) -> Saved best_model.pth
+[Client 11] evaluate | Round 7 | loss=1.3925 acc=0.4923 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 5b589b87-578f-45dd-ad36-170997a02951
+[Client 11] Round 8: Fixed LR = 0.010000
+[Client 11] [Ping] Round 8 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1974 Acc=0.9115 | 3.66s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0615 Acc=0.9514 | 4.02s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0411 Acc=0.9658 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0347 Acc=0.9685 | 3.54s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0304 Acc=0.9699 | 3.17s
+[Client 11] fit done | Round 8 | IPv4: 10.20.104.192 | loss=0.0304 acc=0.9699 | round_time=17.94s | avg_epoch=3.59s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 8ac146f9-ead4-476d-823a-2eb5982b71db
+[Client 11] [Ping] Round 8 (evaluate) -> 127.0.0.1:35981 | Latency: 0.08 ms | Status: SUCCESS
+[Client 11] evaluate | Round 8 | loss=1.9709 acc=0.0684 | ping=0.08ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 90b8fb77-a154-4e7e-bab6-6255910b5375
+[Client 11] Round 9: Fixed LR = 0.010000
+[Client 11] [Ping] Round 9 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1907 Acc=0.9005 | 3.75s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0481 Acc=0.9583 | 4.16s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0380 Acc=0.9620 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0279 Acc=0.9711 | 3.46s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0297 Acc=0.9703 | 3.18s
+[Client 11] fit done | Round 9 | IPv4: 10.20.104.192 | loss=0.0297 acc=0.9703 | round_time=18.15s | avg_epoch=3.63s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message f0e7215b-b7e5-4ec2-9092-cba416be3501
+[Client 11] [Ping] Round 9 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 91.45% (Round 9) -> Saved best_model.pth
+[Client 11] evaluate | Round 9 | loss=0.7701 acc=0.9145 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 050d10d5-a17e-492c-8dd9-5ee7326474ea
+[Client 11] Round 10: Fixed LR = 0.010000
+[Client 11] [Ping] Round 10 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1704 Acc=0.9204 | 4.44s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0598 Acc=0.9522 | 3.80s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0429 Acc=0.9628 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0433 Acc=0.9650 | 3.35s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0212 Acc=0.9736 | 3.17s
+[Client 11] fit done | Round 10 | IPv4: 10.20.104.192 | loss=0.0212 acc=0.9736 | round_time=18.30s | avg_epoch=3.66s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message ba05d376-7fdb-4ecc-8c51-6a277a5cc35b
+[Client 11] [Ping] Round 10 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 10 | loss=1.9334 acc=0.0359 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 005979e5-55a5-49a0-b00c-9695f9bb32b3
+[Client 11] Round 11: Fixed LR = 0.010000
+[Client 11] [Ping] Round 11 (fit) -> 127.0.0.1:35981 | Latency: 0.23 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1598 Acc=0.9150 | 4.46s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0283 Acc=0.9685 | 3.80s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0417 Acc=0.9630 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0492 Acc=0.9601 | 3.29s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0475 Acc=0.9622 | 3.17s
+[Client 11] fit done | Round 11 | IPv4: 10.20.104.192 | loss=0.0475 acc=0.9622 | round_time=18.28s | avg_epoch=3.65s | weights=6012.7KB | ping=0.23ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 5ea6d1ce-8d7d-4b59-b2e4-31a0b0072547
+[Client 11] [Ping] Round 11 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 11 | loss=1.1278 acc=0.7744 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b5704475-f48b-467b-91ee-d54dde5248f9
+[Client 11] Round 12: Fixed LR = 0.010000
+[Client 11] [Ping] Round 12 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1368 Acc=0.9266 | 3.93s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0543 Acc=0.9571 | 4.17s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0283 Acc=0.9681 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0262 Acc=0.9713 | 3.54s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0303 Acc=0.9744 | 3.17s
+[Client 11] fit done | Round 12 | IPv4: 10.20.104.192 | loss=0.0303 acc=0.9744 | round_time=18.37s | avg_epoch=3.67s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 7a369d5f-e26b-48ec-8167-45bb4138c0c4
+[Client 11] [Ping] Round 12 (evaluate) -> 127.0.0.1:35981 | Latency: 0.11 ms | Status: SUCCESS
+[Client 11] evaluate | Round 12 | loss=1.5324 acc=0.3026 | ping=0.11ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message db39a673-3dcc-40a1-87bf-1f8aeef2b686
+[Client 11] Round 13: Fixed LR = 0.010000
+[Client 11] [Ping] Round 13 (fit) -> 127.0.0.1:35981 | Latency: 0.10 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1150 Acc=0.9310 | 4.38s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0467 Acc=0.9632 | 3.65s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0429 Acc=0.9642 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0241 Acc=0.9750 | 3.37s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0201 Acc=0.9760 | 3.18s
+[Client 11] fit done | Round 13 | IPv4: 10.20.104.192 | loss=0.0201 acc=0.9760 | round_time=18.15s | avg_epoch=3.63s | weights=6012.7KB | ping=0.10ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message dafb81fe-132b-41d2-9db2-e20ae7bbf51b
+[Client 11] [Ping] Round 13 (evaluate) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] evaluate | Round 13 | loss=1.0010 acc=0.7094 | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message f57875ee-4fc9-47a9-944f-41dec6dc67ba
+[Client 11] Round 14: Fixed LR = 0.010000
+[Client 11] [Ping] Round 14 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1205 Acc=0.9363 | 4.49s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0337 Acc=0.9689 | 3.88s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0296 Acc=0.9723 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0247 Acc=0.9764 | 3.26s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0195 Acc=0.9786 | 3.15s
+[Client 11] fit done | Round 14 | IPv4: 10.20.104.192 | loss=0.0195 acc=0.9786 | round_time=18.33s | avg_epoch=3.67s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 9c988808-79b1-415c-a36e-70f8dba209bc
+[Client 11] [Ping] Round 14 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 14 | loss=1.3869 acc=0.3487 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 179bf996-965b-4898-936b-95aaf6971480
+[Client 11] Round 15: Fixed LR = 0.010000
+[Client 11] [Ping] Round 15 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1022 Acc=0.9400 | 4.49s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0582 Acc=0.9591 | 3.79s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0253 Acc=0.9725 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0215 Acc=0.9792 | 3.31s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0182 Acc=0.9815 | 3.16s
+[Client 11] fit done | Round 15 | IPv4: 10.20.104.192 | loss=0.0182 acc=0.9815 | round_time=18.34s | avg_epoch=3.67s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 9c7e625a-f813-4d15-bc1a-20da52d0feed
+[Client 11] [Ping] Round 15 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 15 | loss=1.1945 acc=0.6821 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 3bc1d219-7b05-4cd5-a3c4-2a165430b0fe
+[Client 11] Round 16: Fixed LR = 0.010000
+[Client 11] [Ping] Round 16 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1127 Acc=0.9384 | 3.95s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0376 Acc=0.9662 | 4.11s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0264 Acc=0.9733 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0235 Acc=0.9776 | 3.50s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0537 Acc=0.9585 | 3.16s
+[Client 11] fit done | Round 16 | IPv4: 10.20.104.192 | loss=0.0537 acc=0.9585 | round_time=18.29s | avg_epoch=3.66s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message ba11b4e9-c4f8-49c2-8ce6-f27e0b742376
+[Client 11] [Ping] Round 16 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 16 | loss=1.7261 acc=0.2923 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 5e05d11b-bcb0-4385-859a-864e316b5e2d
+[Client 11] Round 17: Fixed LR = 0.010000
+[Client 11] [Ping] Round 17 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0786 Acc=0.9518 | 4.40s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0504 Acc=0.9569 | 4.00s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0432 Acc=0.9670 | 3.53s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0218 Acc=0.9790 | 3.27s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0369 Acc=0.9711 | 3.17s
+[Client 11] fit done | Round 17 | IPv4: 10.20.104.192 | loss=0.0369 acc=0.9711 | round_time=18.37s | avg_epoch=3.67s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message c9f9f4ad-1e64-4bdc-8d94-0404323196fc
+[Client 11] [Ping] Round 17 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 17 | loss=1.2978 acc=0.5692 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message a8322a77-a168-4a14-a4df-da5d414dab9e
+[Client 11] Round 18: Fixed LR = 0.010000
+[Client 11] [Ping] Round 18 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1087 Acc=0.9373 | 4.50s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0261 Acc=0.9713 | 3.93s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0280 Acc=0.9760 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0119 Acc=0.9837 | 3.26s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0106 Acc=0.9858 | 3.19s
+[Client 11] fit done | Round 18 | IPv4: 10.20.104.192 | loss=0.0106 acc=0.9858 | round_time=18.45s | avg_epoch=3.69s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 429e4845-d3e7-4147-ae6b-bb68936d3372
+[Client 11] [Ping] Round 18 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 18 | loss=0.7860 acc=0.8154 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ccfabd9e-7030-4c00-8386-6da46e95fa29
+[Client 11] Round 19: Fixed LR = 0.010000
+[Client 11] [Ping] Round 19 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0776 Acc=0.9579 | 3.67s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0443 Acc=0.9687 | 4.04s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0211 Acc=0.9780 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0152 Acc=0.9813 | 3.50s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0063 Acc=0.9884 | 3.17s
+[Client 11] fit done | Round 19 | IPv4: 10.20.104.192 | loss=0.0063 acc=0.9884 | round_time=17.92s | avg_epoch=3.58s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 53597c66-9057-4fb7-aaa9-0bc70140acdd
+[Client 11] [Ping] Round 19 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 19 | loss=1.1499 acc=0.6427 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 3b7d0dad-29e0-492f-9059-3157af6189f3
+[Client 11] Round 20: Fixed LR = 0.010000
+[Client 11] [Ping] Round 20 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0974 Acc=0.9453 | 4.42s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0288 Acc=0.9756 | 3.80s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0203 Acc=0.9805 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0293 Acc=0.9774 | 3.22s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0153 Acc=0.9827 | 3.17s
+[Client 11] fit done | Round 20 | IPv4: 10.20.104.192 | loss=0.0153 acc=0.9827 | round_time=18.17s | avg_epoch=3.63s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message bdcb0db6-9250-49b7-bcd0-5d73180551f9
+[Client 11] [Ping] Round 20 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 20 | loss=0.7617 acc=0.8085 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ff994fa8-df87-448a-97e9-985f0976b3ab
+[Client 11] Round 21: Fixed LR = 0.010000
+[Client 11] [Ping] Round 21 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0676 Acc=0.9558 | 3.52s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0222 Acc=0.9786 | 4.05s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0186 Acc=0.9797 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0119 Acc=0.9849 | 3.38s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0083 Acc=0.9866 | 3.18s
+[Client 11] fit done | Round 21 | IPv4: 10.20.104.192 | loss=0.0083 acc=0.9866 | round_time=17.69s | avg_epoch=3.54s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 86ebfc38-997a-4a8c-b738-e4e549d164db
+[Client 11] [Ping] Round 21 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 21 | loss=1.3781 acc=0.4889 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ce878a9e-6faf-43f1-a7c9-711739d7a607
+[Client 11] Round 22: Fixed LR = 0.010000
+[Client 11] [Ping] Round 22 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1054 Acc=0.9445 | 4.46s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0251 Acc=0.9768 | 3.81s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0176 Acc=0.9807 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0139 Acc=0.9856 | 3.39s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0092 Acc=0.9872 | 3.17s
+[Client 11] fit done | Round 22 | IPv4: 10.20.104.192 | loss=0.0092 acc=0.9872 | round_time=18.38s | avg_epoch=3.68s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 2df93a11-18e9-4c8e-85f4-d46ae4bc7ce9
+[Client 11] [Ping] Round 22 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 92.99% (Round 22) -> Saved best_model.pth
+[Client 11] evaluate | Round 22 | loss=0.4218 acc=0.9299 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 67a3cada-ca24-43c0-8a30-c131b575dd05
+[Client 11] Round 23: Fixed LR = 0.010000
+[Client 11] [Ping] Round 23 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0549 Acc=0.9648 | 4.40s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0224 Acc=0.9788 | 3.66s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0263 Acc=0.9758 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0467 Acc=0.9750 | 3.27s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0153 Acc=0.9841 | 3.17s
+[Client 11] fit done | Round 23 | IPv4: 10.20.104.192 | loss=0.0153 acc=0.9841 | round_time=18.07s | avg_epoch=3.61s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message cdbfeeb7-f0b6-47dc-a4cb-367b681822bf
+[Client 11] [Ping] Round 23 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 23 | loss=1.1377 acc=0.5368 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message dfbff9f7-4a81-450f-a89d-1c88f5122737
+[Client 11] Round 24: Fixed LR = 0.010000
+[Client 11] [Ping] Round 24 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0885 Acc=0.9447 | 3.88s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0264 Acc=0.9723 | 4.08s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0138 Acc=0.9815 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0104 Acc=0.9870 | 3.45s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0080 Acc=0.9866 | 3.18s
+[Client 11] fit done | Round 24 | IPv4: 10.20.104.192 | loss=0.0080 acc=0.9866 | round_time=18.16s | avg_epoch=3.63s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 9e694bd3-ef28-43f1-8742-5cdd5c702e5b
+[Client 11] [Ping] Round 24 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 24 | loss=0.5908 acc=0.8923 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message a03b56dc-824a-457a-b380-afb5db7cc152
+[Client 11] Round 25: Fixed LR = 0.010000
+[Client 11] [Ping] Round 25 (fit) -> 127.0.0.1:35981 | Latency: 0.07 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0834 Acc=0.9475 | 4.30s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0334 Acc=0.9729 | 3.75s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0162 Acc=0.9805 | 3.53s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0207 Acc=0.9788 | 3.39s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0148 Acc=0.9809 | 3.16s
+[Client 11] fit done | Round 25 | IPv4: 10.20.104.192 | loss=0.0148 acc=0.9809 | round_time=18.13s | avg_epoch=3.63s | weights=6012.7KB | ping=0.07ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 40adebd7-bcc1-4c34-86b8-d1e691058200
+[Client 11] [Ping] Round 25 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 25 | loss=0.9525 acc=0.6564 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message dcb5c564-b1ee-46ba-be04-c547eea838e7
+[Client 11] Round 26: Fixed LR = 0.010000
+[Client 11] [Ping] Round 26 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0877 Acc=0.9493 | 4.47s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0270 Acc=0.9776 | 3.75s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0260 Acc=0.9780 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0129 Acc=0.9851 | 3.24s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0067 Acc=0.9880 | 3.16s
+[Client 11] fit done | Round 26 | IPv4: 10.20.104.192 | loss=0.0067 acc=0.9880 | round_time=18.21s | avg_epoch=3.64s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message ef0e561b-2114-4e97-aa85-82dad0df8a8d
+[Client 11] [Ping] Round 26 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 94.02% (Round 26) -> Saved best_model.pth
+[Client 11] evaluate | Round 26 | loss=0.3339 acc=0.9402 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message d16e523a-d513-48c9-aa7d-3f5979e7c1d6
+[Client 11] Round 27: Fixed LR = 0.010000
+[Client 11] [Ping] Round 27 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0620 Acc=0.9591 | 4.22s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0241 Acc=0.9782 | 4.00s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0170 Acc=0.9815 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0148 Acc=0.9823 | 3.35s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0190 Acc=0.9799 | 3.18s
+[Client 11] fit done | Round 27 | IPv4: 10.20.104.192 | loss=0.0190 acc=0.9799 | round_time=18.32s | avg_epoch=3.66s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 44a1fe48-55fb-4ecb-ae4e-514aff5e8958
+[Client 11] [Ping] Round 27 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 27 | loss=0.6993 acc=0.8342 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message c619bb93-a9a7-4e9e-86fd-ebaf7ffde051
+[Client 11] Round 28: Fixed LR = 0.010000
+[Client 11] [Ping] Round 28 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0598 Acc=0.9607 | 4.34s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0446 Acc=0.9709 | 3.70s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0187 Acc=0.9827 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0100 Acc=0.9849 | 3.22s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0100 Acc=0.9866 | 3.17s
+[Client 11] fit done | Round 28 | IPv4: 10.20.104.192 | loss=0.0100 acc=0.9866 | round_time=18.01s | avg_epoch=3.60s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 1914a1dd-c421-4607-ab55-957e333eb041
+[Client 11] [Ping] Round 28 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 28 | loss=0.4760 acc=0.9060 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 2a6ada8d-d581-448d-b2ba-2bcdf797e9c1
+[Client 11] Round 29: Fixed LR = 0.010000
+[Client 11] [Ping] Round 29 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0669 Acc=0.9542 | 4.42s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0134 Acc=0.9841 | 3.94s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0138 Acc=0.9851 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0134 Acc=0.9839 | 3.31s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0117 Acc=0.9854 | 3.18s
+[Client 11] fit done | Round 29 | IPv4: 10.20.104.192 | loss=0.0117 acc=0.9854 | round_time=18.43s | avg_epoch=3.69s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 6518f1a0-eb84-4639-b620-ebe260aaeb88
+[Client 11] [Ping] Round 29 (evaluate) -> 127.0.0.1:35981 | Latency: 0.07 ms | Status: SUCCESS
+[Client 11] evaluate | Round 29 | loss=0.8122 acc=0.6872 | ping=0.07ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 076f1a83-5137-4725-8e39-5c9a0158981c
+[Client 11] Round 30: Fixed LR = 0.010000
+[Client 11] [Ping] Round 30 (fit) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.1545 Acc=0.9215 | 4.02s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.1278 Acc=0.9266 | 4.07s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0485 Acc=0.9605 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0302 Acc=0.9705 | 3.49s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0426 Acc=0.9666 | 3.18s
+[Client 11] fit done | Round 30 | IPv4: 10.20.104.192 | loss=0.0426 acc=0.9666 | round_time=18.32s | avg_epoch=3.66s | weights=6012.7KB | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 15dfc482-f84c-4a38-98c0-c1dd31e9e156
+[Client 11] [Ping] Round 30 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 30 | loss=0.2980 acc=0.9231 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 17685d77-0aa2-49b1-ae13-d285b14b2203
+[Client 11] Round 31: Fixed LR = 0.010000
+[Client 11] [Ping] Round 31 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0524 Acc=0.9636 | 4.43s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0344 Acc=0.9756 | 3.89s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0243 Acc=0.9772 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0083 Acc=0.9876 | 3.30s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0065 Acc=0.9872 | 3.17s
+[Client 11] fit done | Round 31 | IPv4: 10.20.104.192 | loss=0.0065 acc=0.9872 | round_time=18.36s | avg_epoch=3.67s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message d82ff1ab-7ce2-4be4-8649-3a7fb754bc6b
+[Client 11] [Ping] Round 31 (evaluate) -> 127.0.0.1:35981 | Latency: 0.07 ms | Status: SUCCESS
+[Client 11] evaluate | Round 31 | loss=0.5873 acc=0.8786 | ping=0.07ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 2f78de7c-c4d8-4858-bf4f-0d26b072d61b
+[Client 11] Round 32: Fixed LR = 0.010000
+[Client 11] [Ping] Round 32 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0494 Acc=0.9660 | 4.34s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0307 Acc=0.9736 | 3.86s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0140 Acc=0.9829 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0109 Acc=0.9870 | 3.20s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0079 Acc=0.9874 | 3.18s
+[Client 11] fit done | Round 32 | IPv4: 10.20.104.192 | loss=0.0079 acc=0.9874 | round_time=18.13s | avg_epoch=3.63s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 852505cb-38b0-4918-bdf0-970ace698bdf
+[Client 11] [Ping] Round 32 (evaluate) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] evaluate | Round 32 | loss=0.6103 acc=0.8530 | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 0988957e-f545-4f96-b8a2-be674ef2c8ff
+[Client 11] Round 33: Fixed LR = 0.010000
+[Client 11] [Ping] Round 33 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0477 Acc=0.9691 | 4.50s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0148 Acc=0.9827 | 3.75s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0056 Acc=0.9888 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0192 Acc=0.9821 | 3.32s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0327 Acc=0.9731 | 3.16s
+[Client 11] fit done | Round 33 | IPv4: 10.20.104.192 | loss=0.0327 acc=0.9731 | round_time=18.28s | avg_epoch=3.66s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message dfc190b9-b0ec-49a7-9404-a25e7ed2202e
+[Client 11] [Ping] Round 33 (evaluate) -> 127.0.0.1:35981 | Latency: 0.23 ms | Status: SUCCESS
+[Client 11] evaluate | Round 33 | loss=0.4830 acc=0.8872 | ping=0.23ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b3f227ad-0127-4c8e-9436-054a7e73de82
+[Client 11] Round 34: Fixed LR = 0.010000
+[Client 11] [Ping] Round 34 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0324 Acc=0.9756 | 3.69s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0174 Acc=0.9819 | 4.12s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0166 Acc=0.9819 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0148 Acc=0.9870 | 3.45s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0056 Acc=0.9886 | 3.17s
+[Client 11] fit done | Round 34 | IPv4: 10.20.104.192 | loss=0.0056 acc=0.9886 | round_time=18.00s | avg_epoch=3.60s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 5ecfda66-7166-429e-ab0b-5d9c19097d18
+[Client 11] [Ping] Round 34 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 34 | loss=0.5746 acc=0.8274 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message bbd5ccaf-9216-4e74-a0c0-8a7d3376f812
+[Client 11] Round 35: Fixed LR = 0.010000
+[Client 11] [Ping] Round 35 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0519 Acc=0.9630 | 4.46s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0193 Acc=0.9795 | 3.82s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0187 Acc=0.9817 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0070 Acc=0.9892 | 3.31s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0059 Acc=0.9900 | 3.17s
+[Client 11] fit done | Round 35 | IPv4: 10.20.104.192 | loss=0.0059 acc=0.9900 | round_time=18.33s | avg_epoch=3.67s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 7c725188-33a4-4e55-973d-1aa55bacf54d
+[Client 11] [Ping] Round 35 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 35 | loss=0.5754 acc=0.8615 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ae1e0b8f-83b8-4585-9640-aca7ba881694
+[Client 11] Round 36: Fixed LR = 0.010000
+[Client 11] [Ping] Round 36 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0504 Acc=0.9628 | 4.49s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0187 Acc=0.9805 | 3.84s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0078 Acc=0.9872 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0077 Acc=0.9878 | 3.25s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0089 Acc=0.9886 | 3.14s
+[Client 11] fit done | Round 36 | IPv4: 10.20.104.192 | loss=0.0089 acc=0.9886 | round_time=18.29s | avg_epoch=3.66s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 7839924a-2abb-4d15-9842-4a4f8190217c
+[Client 11] [Ping] Round 36 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 36 | loss=0.3822 acc=0.9145 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 9b803e17-250e-49f9-ae3e-096c663d93c0
+[Client 11] Round 37: Fixed LR = 0.010000
+[Client 11] [Ping] Round 37 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0462 Acc=0.9656 | 4.32s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0184 Acc=0.9807 | 3.77s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0075 Acc=0.9880 | 3.60s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0053 Acc=0.9898 | 3.41s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0127 Acc=0.9860 | 3.18s
+[Client 11] fit done | Round 37 | IPv4: 10.20.104.192 | loss=0.0127 acc=0.9860 | round_time=18.28s | avg_epoch=3.66s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 05ede1be-bec2-405a-baf2-0325859e9439
+[Client 11] [Ping] Round 37 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 37 | loss=0.4683 acc=0.8957 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 22cbf86e-f6ca-4af3-9631-dbc10975da6f
+[Client 11] Round 38: Fixed LR = 0.010000
+[Client 11] [Ping] Round 38 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0295 Acc=0.9754 | 3.94s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0151 Acc=0.9854 | 3.85s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0113 Acc=0.9864 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0068 Acc=0.9870 | 3.52s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0106 Acc=0.9874 | 3.18s
+[Client 11] fit done | Round 38 | IPv4: 10.20.104.192 | loss=0.0106 acc=0.9874 | round_time=18.07s | avg_epoch=3.61s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 7d7c79e4-f83e-44e1-863c-8541dc3df9da
+[Client 11] [Ping] Round 38 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 38 | loss=0.4670 acc=0.8872 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b014e366-b639-48f0-955f-9002d4ef66b2
+[Client 11] Round 39: Fixed LR = 0.010000
+[Client 11] [Ping] Round 39 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0369 Acc=0.9713 | 3.62s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0223 Acc=0.9813 | 4.03s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0072 Acc=0.9890 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0068 Acc=0.9898 | 3.38s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0062 Acc=0.9902 | 3.17s
+[Client 11] fit done | Round 39 | IPv4: 10.20.104.192 | loss=0.0062 acc=0.9902 | round_time=17.79s | avg_epoch=3.56s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 65d0346a-e7ef-4f67-85ee-e0a94510a8ad
+[Client 11] [Ping] Round 39 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 39 | loss=0.5383 acc=0.8615 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 78d42a2e-3b6b-4f05-a608-7988907544a5
+[Client 11] Round 40: Fixed LR = 0.010000
+[Client 11] [Ping] Round 40 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0347 Acc=0.9717 | 4.16s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0103 Acc=0.9868 | 3.90s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0144 Acc=0.9854 | 3.53s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0104 Acc=0.9860 | 3.43s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0073 Acc=0.9886 | 3.17s
+[Client 11] fit done | Round 40 | IPv4: 10.20.104.192 | loss=0.0073 acc=0.9886 | round_time=18.20s | avg_epoch=3.64s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message a46a9d8a-0314-4d43-9e02-47cd4c028077
+[Client 11] [Ping] Round 40 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 40 | loss=0.3520 acc=0.9043 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message d92f7b3b-7600-4329-83c2-c21a4754fcda
+[Client 11] Round 41: Fixed LR = 0.010000
+[Client 11] [Ping] Round 41 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0476 Acc=0.9693 | 3.47s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0323 Acc=0.9725 | 4.12s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0103 Acc=0.9849 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0096 Acc=0.9868 | 3.51s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0129 Acc=0.9886 | 3.19s
+[Client 11] fit done | Round 41 | IPv4: 10.20.104.192 | loss=0.0129 acc=0.9886 | round_time=17.88s | avg_epoch=3.58s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 251022a7-15c6-4cdf-b7a9-2fb4dd534429
+[Client 11] [Ping] Round 41 (evaluate) -> 127.0.0.1:35981 | Latency: 0.08 ms | Status: SUCCESS
+[Client 11] evaluate | Round 41 | loss=0.3371 acc=0.9248 | ping=0.08ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message da0fec98-2321-417c-8e22-9e3d93e2d385
+[Client 11] Round 42: Fixed LR = 0.010000
+[Client 11] [Ping] Round 42 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0414 Acc=0.9697 | 4.06s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0166 Acc=0.9823 | 3.71s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0177 Acc=0.9837 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0178 Acc=0.9770 | 3.46s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0091 Acc=0.9874 | 3.18s
+[Client 11] fit done | Round 42 | IPv4: 10.20.104.192 | loss=0.0091 acc=0.9874 | round_time=17.98s | avg_epoch=3.60s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 0ceb815c-515c-4dac-b4b2-13e998af49ee
+[Client 11] [Ping] Round 42 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 42 | loss=0.4263 acc=0.8838 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 47b50d86-f8f4-46ab-abcf-cec0c7870b70
+[Client 11] Round 43: Fixed LR = 0.010000
+[Client 11] [Ping] Round 43 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0388 Acc=0.9709 | 4.13s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0374 Acc=0.9752 | 4.06s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0260 Acc=0.9770 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0108 Acc=0.9849 | 3.33s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0067 Acc=0.9886 | 3.17s
+[Client 11] fit done | Round 43 | IPv4: 10.20.104.192 | loss=0.0067 acc=0.9886 | round_time=18.24s | avg_epoch=3.65s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message b9636ed2-03ce-43ce-bf0d-6b7e2a4c4a2b
+[Client 11] [Ping] Round 43 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 43 | loss=0.2440 acc=0.9282 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message c31152af-663d-4ff3-bda0-c9299bf8d487
+[Client 11] Round 44: Fixed LR = 0.010000
+[Client 11] [Ping] Round 44 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0332 Acc=0.9738 | 3.77s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0126 Acc=0.9856 | 4.18s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0441 Acc=0.9770 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0173 Acc=0.9819 | 3.43s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0113 Acc=0.9856 | 3.19s
+[Client 11] fit done | Round 44 | IPv4: 10.20.104.192 | loss=0.0113 acc=0.9856 | round_time=18.14s | avg_epoch=3.63s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 0b5cf40f-6a67-40c4-b6dc-b12c36d7495c
+[Client 11] [Ping] Round 44 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 44 | loss=0.2476 acc=0.9299 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 194bb6cc-ccc3-4960-971a-912aba903912
+[Client 11] Round 45: Fixed LR = 0.010000
+[Client 11] [Ping] Round 45 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0262 Acc=0.9786 | 3.87s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0232 Acc=0.9788 | 4.01s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0088 Acc=0.9876 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0135 Acc=0.9876 | 3.49s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0065 Acc=0.9898 | 3.17s
+[Client 11] fit done | Round 45 | IPv4: 10.20.104.192 | loss=0.0065 acc=0.9898 | round_time=18.11s | avg_epoch=3.62s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 03ea4c2f-1b3a-4a96-8c2a-8d319b5317eb
+[Client 11] [Ping] Round 45 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 45 | loss=0.5032 acc=0.8632 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message eb1dbd9d-6f9f-4b8c-a15a-2ede4dec833b
+[Client 11] Round 46: Fixed LR = 0.010000
+[Client 11] [Ping] Round 46 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0262 Acc=0.9764 | 4.04s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0127 Acc=0.9847 | 3.82s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0307 Acc=0.9790 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0095 Acc=0.9884 | 3.42s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0052 Acc=0.9902 | 3.17s
+[Client 11] fit done | Round 46 | IPv4: 10.20.104.192 | loss=0.0052 acc=0.9902 | round_time=17.99s | avg_epoch=3.60s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message aae53e22-7f6e-43db-9540-056023f0cf2d
+[Client 11] [Ping] Round 46 (evaluate) -> 127.0.0.1:35981 | Latency: 0.14 ms | Status: SUCCESS
+[Client 11] evaluate | Round 46 | loss=0.3494 acc=0.9179 | ping=0.14ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 1e5f4d02-e005-42a0-b1b3-79fbbee3d144
+[Client 11] Round 47: Fixed LR = 0.010000
+[Client 11] [Ping] Round 47 (fit) -> 127.0.0.1:35981 | Latency: 0.29 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0234 Acc=0.9784 | 4.29s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0105 Acc=0.9858 | 3.92s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0324 Acc=0.9790 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0146 Acc=0.9845 | 3.43s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0079 Acc=0.9896 | 3.13s
+[Client 11] fit done | Round 47 | IPv4: 10.20.104.192 | loss=0.0079 acc=0.9896 | round_time=18.32s | avg_epoch=3.66s | weights=6012.7KB | ping=0.29ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 0697a32e-3aa8-414c-a73c-5db200dd674a
+[Client 11] [Ping] Round 47 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 47 | loss=0.5266 acc=0.8274 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 71e8a272-40f1-40bf-aca5-b63b9639ac92
+[Client 11] Round 48: Fixed LR = 0.010000
+[Client 11] [Ping] Round 48 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0408 Acc=0.9691 | 3.78s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0079 Acc=0.9882 | 4.15s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0309 Acc=0.9809 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0105 Acc=0.9856 | 3.43s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0053 Acc=0.9874 | 3.17s
+[Client 11] fit done | Round 48 | IPv4: 10.20.104.192 | loss=0.0053 acc=0.9874 | round_time=18.08s | avg_epoch=3.62s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 91fb0407-fdab-4092-b1cd-6664134f3d02
+[Client 11] [Ping] Round 48 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 48 | loss=0.2824 acc=0.9197 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 78aba712-5de7-46e4-9e4a-70683e1a4eb8
+[Client 11] Round 49: Fixed LR = 0.010000
+[Client 11] [Ping] Round 49 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0236 Acc=0.9774 | 4.40s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0115 Acc=0.9860 | 3.85s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0049 Acc=0.9902 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0064 Acc=0.9892 | 3.40s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0029 Acc=0.9931 | 3.17s
+[Client 11] fit done | Round 49 | IPv4: 10.20.104.192 | loss=0.0029 acc=0.9931 | round_time=18.36s | avg_epoch=3.67s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message e9664ffd-678d-4d81-b936-127f96c8bd4f
+[Client 11] [Ping] Round 49 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 49 | loss=0.2632 acc=0.9248 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 56139307-3880-419a-9d0b-a5248c2e32f1
+[Client 11] Round 50: Fixed LR = 0.010000
+[Client 11] [Ping] Round 50 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0470 Acc=0.9664 | 4.13s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0162 Acc=0.9805 | 3.95s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0091 Acc=0.9882 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0052 Acc=0.9910 | 3.28s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0137 Acc=0.9888 | 3.17s
+[Client 11] fit done | Round 50 | IPv4: 10.20.104.192 | loss=0.0137 acc=0.9888 | round_time=18.10s | avg_epoch=3.62s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message fd4b8071-a658-4c4d-b2f4-9758a8179574
+[Client 11] [Ping] Round 50 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 50 | loss=0.3417 acc=0.9248 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 44e32b73-808d-46d8-9868-59da2e0961ec
+[Client 11] Round 51: Fixed LR = 0.010000
+[Client 11] [Ping] Round 51 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0451 Acc=0.9685 | 3.80s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0147 Acc=0.9829 | 4.11s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0148 Acc=0.9876 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0207 Acc=0.9811 | 3.44s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0118 Acc=0.9870 | 3.17s
+[Client 11] fit done | Round 51 | IPv4: 10.20.104.192 | loss=0.0118 acc=0.9870 | round_time=18.08s | avg_epoch=3.62s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 134f919a-531b-43c4-8dee-dd8b61d17079
+[Client 11] [Ping] Round 51 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 51 | loss=0.2216 acc=0.9316 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ef7bfb79-a270-401b-8b1a-ad11f9aef9ad
+[Client 11] Round 52: Fixed LR = 0.010000
+[Client 11] [Ping] Round 52 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0175 Acc=0.9821 | 3.75s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0056 Acc=0.9900 | 4.02s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0054 Acc=0.9890 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0064 Acc=0.9898 | 3.49s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0044 Acc=0.9921 | 3.15s
+[Client 11] fit done | Round 52 | IPv4: 10.20.104.192 | loss=0.0044 acc=0.9921 | round_time=17.96s | avg_epoch=3.59s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message eb6087a5-3923-4ef6-9a0b-f907eeda4f14
+[Client 11] [Ping] Round 52 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 52 | loss=0.2210 acc=0.9402 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 4f8adc75-4e27-4845-bb0b-b4f960f824dd
+[Client 11] Round 53: Fixed LR = 0.010000
+[Client 11] [Ping] Round 53 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0270 Acc=0.9766 | 4.52s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0070 Acc=0.9876 | 3.58s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0091 Acc=0.9892 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0100 Acc=0.9872 | 3.19s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0085 Acc=0.9908 | 3.17s
+[Client 11] fit done | Round 53 | IPv4: 10.20.104.192 | loss=0.0085 acc=0.9908 | round_time=18.00s | avg_epoch=3.60s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message ea0ba86b-5919-4951-8696-1996b14b693d
+[Client 11] [Ping] Round 53 (evaluate) -> 127.0.0.1:35981 | Latency: 0.08 ms | Status: SUCCESS
+[Client 11] evaluate | Round 53 | loss=0.2983 acc=0.9368 | ping=0.08ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 1c42c35a-7932-49bd-bc1f-8fd92c42eee3
+[Client 11] Round 54: Fixed LR = 0.010000
+[Client 11] [Ping] Round 54 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0379 Acc=0.9748 | 3.79s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0125 Acc=0.9851 | 3.90s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0047 Acc=0.9900 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0056 Acc=0.9910 | 3.54s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0138 Acc=0.9888 | 3.16s
+[Client 11] fit done | Round 54 | IPv4: 10.20.104.192 | loss=0.0138 acc=0.9888 | round_time=17.96s | avg_epoch=3.59s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 00c733bf-cae7-4cdc-8159-c916e51fba2d
+[Client 11] [Ping] Round 54 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 54 | loss=0.3167 acc=0.9077 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message d10137bd-66da-4119-892b-9f09acfe2ede
+[Client 11] Round 55: Fixed LR = 0.010000
+[Client 11] [Ping] Round 55 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0212 Acc=0.9784 | 4.44s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0112 Acc=0.9878 | 3.89s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0102 Acc=0.9898 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0311 Acc=0.9821 | 3.40s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0086 Acc=0.9882 | 3.17s
+[Client 11] fit done | Round 55 | IPv4: 10.20.104.192 | loss=0.0086 acc=0.9882 | round_time=18.46s | avg_epoch=3.69s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message cf60947c-4352-4cf0-aa25-88418669f1dd
+[Client 11] [Ping] Round 55 (evaluate) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] evaluate | Round 55 | loss=0.2248 acc=0.9402 | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message cd4a559e-87fc-4bf9-9f4e-bc1597164bde
+[Client 11] Round 56: Fixed LR = 0.010000
+[Client 11] [Ping] Round 56 (fit) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0161 Acc=0.9819 | 3.85s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0090 Acc=0.9882 | 3.98s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0081 Acc=0.9880 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0034 Acc=0.9917 | 3.43s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0037 Acc=0.9919 | 3.17s
+[Client 11] fit done | Round 56 | IPv4: 10.20.104.192 | loss=0.0037 acc=0.9919 | round_time=17.98s | avg_epoch=3.60s | weights=6012.7KB | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 4c5d0057-86a9-486d-917c-f58e8be8af4e
+[Client 11] [Ping] Round 56 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 56 | loss=0.3732 acc=0.8838 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message cb96af33-829d-4673-92f0-77f85e6e30a6
+[Client 11] Round 57: Fixed LR = 0.010000
+[Client 11] [Ping] Round 57 (fit) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0241 Acc=0.9780 | 4.07s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0087 Acc=0.9864 | 3.97s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0047 Acc=0.9902 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0103 Acc=0.9902 | 3.46s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0082 Acc=0.9898 | 3.17s
+[Client 11] fit done | Round 57 | IPv4: 10.20.104.192 | loss=0.0082 acc=0.9898 | round_time=18.21s | avg_epoch=3.64s | weights=6012.7KB | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 1bf75ab3-6193-4405-9530-e0d49b43b552
+[Client 11] [Ping] Round 57 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 57 | loss=0.2510 acc=0.9265 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 5739f2d2-8e38-42e0-b51b-1a7c19c324f0
+[Client 11] Round 58: Fixed LR = 0.010000
+[Client 11] [Ping] Round 58 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0175 Acc=0.9809 | 4.21s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0124 Acc=0.9858 | 3.91s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0123 Acc=0.9862 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0179 Acc=0.9817 | 3.35s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0050 Acc=0.9894 | 3.17s
+[Client 11] fit done | Round 58 | IPv4: 10.20.104.192 | loss=0.0050 acc=0.9894 | round_time=18.21s | avg_epoch=3.64s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message d21d6e07-a4d4-4dd5-a2ea-45e1dc7d3123
+[Client 11] [Ping] Round 58 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 58 | loss=0.2820 acc=0.9162 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 93823e59-87f6-4781-9102-cdff81f9e1f7
+[Client 11] Round 59: Fixed LR = 0.010000
+[Client 11] [Ping] Round 59 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0193 Acc=0.9801 | 4.39s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0149 Acc=0.9851 | 3.90s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0078 Acc=0.9872 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0109 Acc=0.9906 | 3.27s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0035 Acc=0.9910 | 3.16s
+[Client 11] fit done | Round 59 | IPv4: 10.20.104.192 | loss=0.0035 acc=0.9910 | round_time=18.29s | avg_epoch=3.66s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message df68bcba-bd5f-497e-bf0c-bab595e0d2cf
+[Client 11] [Ping] Round 59 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 59 | loss=0.3122 acc=0.9094 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message ae93786a-70b7-40ae-9942-a88e6af6d74d
+[Client 11] Round 60: Fixed LR = 0.010000
+[Client 11] [Ping] Round 60 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0342 Acc=0.9744 | 4.41s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0136 Acc=0.9862 | 3.89s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0482 Acc=0.9845 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0457 Acc=0.9622 | 3.41s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0257 Acc=0.9766 | 3.18s
+[Client 11] fit done | Round 60 | IPv4: 10.20.104.192 | loss=0.0257 acc=0.9766 | round_time=18.44s | avg_epoch=3.69s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 17850c31-dd7c-49a8-8653-6b9cca6e158f
+[Client 11] [Ping] Round 60 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 60 | loss=0.4575 acc=0.8530 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 106eec7f-8d63-40c0-b397-a219934e91be
+[Client 11] Round 61: Fixed LR = 0.010000
+[Client 11] [Ping] Round 61 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0727 Acc=0.9615 | 4.34s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0917 Acc=0.9402 | 3.83s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0410 Acc=0.9652 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0224 Acc=0.9725 | 3.36s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0220 Acc=0.9774 | 3.15s
+[Client 11] fit done | Round 61 | IPv4: 10.20.104.192 | loss=0.0220 acc=0.9774 | round_time=18.24s | avg_epoch=3.65s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 49f87720-bb38-4016-87b5-93ffac904271
+[Client 11] [Ping] Round 61 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 95.21% (Round 61) -> Saved best_model.pth
+[Client 11] evaluate | Round 61 | loss=0.1499 acc=0.9521 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message c03a219c-682c-4437-8c3e-0004939d62dc
+[Client 11] Round 62: Fixed LR = 0.010000
+[Client 11] [Ping] Round 62 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0191 Acc=0.9821 | 3.97s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0345 Acc=0.9719 | 3.98s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0161 Acc=0.9858 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0107 Acc=0.9870 | 3.29s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0048 Acc=0.9908 | 3.19s
+[Client 11] fit done | Round 62 | IPv4: 10.20.104.192 | loss=0.0048 acc=0.9908 | round_time=18.01s | avg_epoch=3.60s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 57ae6c5c-c5c7-454a-9167-0a75bcf98eec
+[Client 11] [Ping] Round 62 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 62 | loss=0.2770 acc=0.9197 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b6395bf3-7e94-4b32-8acf-916436f30973
+[Client 11] Round 63: Fixed LR = 0.010000
+[Client 11] [Ping] Round 63 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0280 Acc=0.9797 | 4.26s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0041 Acc=0.9904 | 3.90s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0071 Acc=0.9894 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0045 Acc=0.9919 | 3.30s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0129 Acc=0.9884 | 3.16s
+[Client 11] fit done | Round 63 | IPv4: 10.20.104.192 | loss=0.0129 acc=0.9884 | round_time=18.20s | avg_epoch=3.64s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 4c8a2f03-1ec4-454e-9dd1-09d66bb13388
+[Client 11] [Ping] Round 63 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 63 | loss=0.3369 acc=0.8889 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message e85e50d3-7cf2-4ead-bc44-5008084e3433
+[Client 11] Round 64: Fixed LR = 0.010000
+[Client 11] [Ping] Round 64 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0168 Acc=0.9815 | 4.42s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0046 Acc=0.9896 | 3.70s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0068 Acc=0.9900 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0050 Acc=0.9915 | 3.35s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0041 Acc=0.9913 | 3.17s
+[Client 11] fit done | Round 64 | IPv4: 10.20.104.192 | loss=0.0041 acc=0.9913 | round_time=18.22s | avg_epoch=3.64s | weights=6012.7KB | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message eb0c1d72-2bbb-40bf-8752-f169a19d7e54
+[Client 11] [Ping] Round 64 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 64 | loss=0.1888 acc=0.9385 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message dd0fd995-0e08-43ac-84a2-6d544bcfaea2
+[Client 11] Round 65: Fixed LR = 0.010000
+[Client 11] [Ping] Round 65 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0235 Acc=0.9772 | 3.87s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0178 Acc=0.9854 | 4.12s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0083 Acc=0.9876 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0129 Acc=0.9888 | 3.45s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0076 Acc=0.9884 | 3.17s
+[Client 11] fit done | Round 65 | IPv4: 10.20.104.192 | loss=0.0076 acc=0.9884 | round_time=18.17s | avg_epoch=3.63s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 14d90e6a-b9d9-4b47-8e03-f48b2f9f33ef
+[Client 11] [Ping] Round 65 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 65 | loss=0.3678 acc=0.8991 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 4d79296c-b2ce-49bb-b0ed-45133a20bfc0
+[Client 11] Round 66: Fixed LR = 0.010000
+[Client 11] [Ping] Round 66 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0261 Acc=0.9790 | 4.46s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0085 Acc=0.9892 | 3.75s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0045 Acc=0.9913 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0064 Acc=0.9925 | 3.33s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0041 Acc=0.9921 | 3.19s
+[Client 11] fit done | Round 66 | IPv4: 10.20.104.192 | loss=0.0041 acc=0.9921 | round_time=18.29s | avg_epoch=3.66s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message a30a69f9-522d-411e-927b-98fe455a9cf0
+[Client 11] [Ping] Round 66 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 66 | loss=0.3315 acc=0.9026 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message c55efaa3-ab2a-4959-8907-0cbc0211d7f2
+[Client 11] Round 67: Fixed LR = 0.010000
+[Client 11] [Ping] Round 67 (fit) -> 127.0.0.1:35981 | Latency: 0.63 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0204 Acc=0.9817 | 4.27s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0066 Acc=0.9888 | 3.82s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0056 Acc=0.9902 | 3.54s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0202 Acc=0.9843 | 3.42s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0070 Acc=0.9892 | 3.17s
+[Client 11] fit done | Round 67 | IPv4: 10.20.104.192 | loss=0.0070 acc=0.9892 | round_time=18.22s | avg_epoch=3.64s | weights=6012.7KB | ping=0.63ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 7a138402-223f-4a18-9f7a-4c24a18a4593
+[Client 11] [Ping] Round 67 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 67 | loss=0.4570 acc=0.8991 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message c9b7ee13-b545-44c7-8e26-589c6be996b0
+[Client 11] Round 68: Fixed LR = 0.010000
+[Client 11] [Ping] Round 68 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0488 Acc=0.9668 | 4.32s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0092 Acc=0.9858 | 3.87s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0062 Acc=0.9892 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0058 Acc=0.9898 | 3.26s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0089 Acc=0.9904 | 3.15s
+[Client 11] fit done | Round 68 | IPv4: 10.20.104.192 | loss=0.0089 acc=0.9904 | round_time=18.19s | avg_epoch=3.64s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message b8898433-130d-421f-84a9-d2eab2aa91e5
+[Client 11] [Ping] Round 68 (evaluate) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] evaluate | Round 68 | loss=0.2348 acc=0.9453 | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 2b10c1cb-f6ac-442e-b8b6-66c6decae2f8
+[Client 11] Round 69: Fixed LR = 0.010000
+[Client 11] [Ping] Round 69 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0127 Acc=0.9847 | 3.67s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0067 Acc=0.9888 | 4.04s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0060 Acc=0.9904 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0045 Acc=0.9923 | 3.37s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0036 Acc=0.9927 | 3.18s
+[Client 11] fit done | Round 69 | IPv4: 10.20.104.192 | loss=0.0036 acc=0.9927 | round_time=17.80s | avg_epoch=3.56s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 84b3f6c1-1e73-49c8-9001-924ca798589e
+[Client 11] [Ping] Round 69 (evaluate) -> 127.0.0.1:35981 | Latency: 0.03 ms | Status: SUCCESS
+[Client 11] evaluate | Round 69 | loss=0.2598 acc=0.9214 | ping=0.03ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 1a88fc5e-637c-4e38-af12-930d2d3a2173
+[Client 11] Round 70: Fixed LR = 0.010000
+[Client 11] [Ping] Round 70 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0158 Acc=0.9821 | 4.47s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0056 Acc=0.9900 | 3.72s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0031 Acc=0.9929 | 3.59s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0134 Acc=0.9839 | 3.22s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0535 Acc=0.9721 | 3.16s
+[Client 11] fit done | Round 70 | IPv4: 10.20.104.192 | loss=0.0535 acc=0.9721 | round_time=18.16s | avg_epoch=3.63s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 95c5c2db-0a51-4604-8ff2-c0d175e21b91
+[Client 11] [Ping] Round 70 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 70 | loss=0.1929 acc=0.9299 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b42e612a-19ea-43c2-b6b7-6acaff5d606c
+[Client 11] Round 71: Fixed LR = 0.010000
+[Client 11] [Ping] Round 71 (fit) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0202 Acc=0.9807 | 3.94s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0233 Acc=0.9778 | 4.00s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0120 Acc=0.9860 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0119 Acc=0.9882 | 3.47s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0062 Acc=0.9904 | 3.17s
+[Client 11] fit done | Round 71 | IPv4: 10.20.104.192 | loss=0.0062 acc=0.9904 | round_time=18.15s | avg_epoch=3.63s | weights=6012.7KB | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message f37cf7e2-05b9-4923-a4c1-79fba20d9573
+[Client 11] [Ping] Round 71 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 71 | loss=0.2533 acc=0.9248 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 0e35afe0-fe8a-4d82-bcf6-2de4d97195d0
+[Client 11] Round 72: Fixed LR = 0.010000
+[Client 11] [Ping] Round 72 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0236 Acc=0.9797 | 4.49s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0098 Acc=0.9866 | 3.60s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0040 Acc=0.9919 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0038 Acc=0.9917 | 3.17s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0024 Acc=0.9929 | 3.16s
+[Client 11] fit done | Round 72 | IPv4: 10.20.104.192 | loss=0.0024 acc=0.9929 | round_time=17.99s | avg_epoch=3.60s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message c631b30d-4e2f-4976-bbbf-b4d0ceb14f99
+[Client 11] [Ping] Round 72 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 72 | loss=0.3365 acc=0.9094 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 6a10c095-be39-48b2-984c-b858e58157cf
+[Client 11] Round 73: Fixed LR = 0.010000
+[Client 11] [Ping] Round 73 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0266 Acc=0.9774 | 4.41s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0232 Acc=0.9833 | 3.79s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0047 Acc=0.9904 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0040 Acc=0.9906 | 3.27s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0169 Acc=0.9878 | 3.17s
+[Client 11] fit done | Round 73 | IPv4: 10.20.104.192 | loss=0.0169 acc=0.9878 | round_time=18.20s | avg_epoch=3.64s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message b4f53127-f117-48e4-b19c-36c8d8a3e823
+[Client 11] [Ping] Round 73 (evaluate) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] evaluate | Round 73 | loss=0.5187 acc=0.8598 | ping=0.06ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 1ae93543-f460-4448-84b5-244f6646159a
+[Client 11] Round 74: Fixed LR = 0.010000
+[Client 11] [Ping] Round 74 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0230 Acc=0.9766 | 3.71s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0139 Acc=0.9872 | 4.06s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0047 Acc=0.9908 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0019 Acc=0.9931 | 3.39s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0017 Acc=0.9939 | 3.15s
+[Client 11] fit done | Round 74 | IPv4: 10.20.104.192 | loss=0.0017 acc=0.9939 | round_time=17.88s | avg_epoch=3.58s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 821db18d-5f57-4334-a13d-c8ff179bae19
+[Client 11] [Ping] Round 74 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 74 | loss=0.2767 acc=0.9060 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message b7e3b334-4b98-4fc1-a419-e93dedfe840b
+[Client 11] Round 75: Fixed LR = 0.010000
+[Client 11] [Ping] Round 75 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0124 Acc=0.9845 | 4.52s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0041 Acc=0.9921 | 3.76s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0075 Acc=0.9900 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0033 Acc=0.9931 | 3.24s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0023 Acc=0.9933 | 3.17s
+[Client 11] fit done | Round 75 | IPv4: 10.20.104.192 | loss=0.0023 acc=0.9933 | round_time=18.25s | avg_epoch=3.65s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 06a8a1c7-5f22-4c26-a98d-a7bc6578dafd
+[Client 11] [Ping] Round 75 (evaluate) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] evaluate | Round 75 | loss=0.4820 acc=0.8735 | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message af89407c-9a26-440f-a8af-c8c3abde1a84
+[Client 11] Round 76: Fixed LR = 0.010000
+[Client 11] [Ping] Round 76 (fit) -> 127.0.0.1:35981 | Latency: 0.05 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0649 Acc=0.9544 | 3.91s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0189 Acc=0.9784 | 4.00s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0119 Acc=0.9843 | 3.56s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0068 Acc=0.9872 | 3.48s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0046 Acc=0.9906 | 3.17s
+[Client 11] fit done | Round 76 | IPv4: 10.20.104.192 | loss=0.0046 acc=0.9906 | round_time=18.12s | avg_epoch=3.62s | weights=6012.7KB | ping=0.05ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 28c65062-bbe3-4489-b7f2-f6f238ca7a42
+[Client 11] [Ping] Round 76 (evaluate) -> 127.0.0.1:35981 | Latency: 0.07 ms | Status: SUCCESS
+[Client 11] evaluate | Round 76 | loss=0.1664 acc=0.9436 | ping=0.07ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 9cbc2664-d553-48e6-96f3-e13bba9d8386
+[Client 11] Round 77: Fixed LR = 0.010000
+[Client 11] [Ping] Round 77 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0130 Acc=0.9833 | 3.92s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0110 Acc=0.9886 | 4.01s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0147 Acc=0.9860 | 3.58s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0067 Acc=0.9888 | 3.46s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0038 Acc=0.9923 | 3.15s
+[Client 11] fit done | Round 77 | IPv4: 10.20.104.192 | loss=0.0038 acc=0.9923 | round_time=18.13s | avg_epoch=3.63s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 92f56083-9590-4c39-9faf-5647fe3cc8d0
+[Client 11] [Ping] Round 77 (evaluate) -> 127.0.0.1:35981 | Latency: 0.01 ms | Status: SUCCESS
+[Client 11] evaluate | Round 77 | loss=0.5527 acc=0.9009 | ping=0.01ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 70af386b-8674-441a-9679-397767e01b9f
+[Client 11] Round 78: Fixed LR = 0.010000
+[Client 11] [Ping] Round 78 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0339 Acc=0.9705 | 3.68s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0066 Acc=0.9880 | 4.13s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0055 Acc=0.9913 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0084 Acc=0.9888 | 3.50s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0104 Acc=0.9904 | 3.16s
+[Client 11] fit done | Round 78 | IPv4: 10.20.104.192 | loss=0.0104 acc=0.9904 | round_time=18.02s | avg_epoch=3.60s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message dbd0b494-0637-44a4-9f4c-8eb6f9373930
+[Client 11] [Ping] Round 78 (evaluate) -> 127.0.0.1:35981 | Latency: 0.02 ms | Status: SUCCESS
+[Client 11] evaluate | Round 78 | loss=0.2761 acc=0.9179 | ping=0.02ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message fd3b9b00-b27f-4835-a934-5078d064cc22
+[Client 11] Round 79: Fixed LR = 0.010000
+[Client 11] [Ping] Round 79 (fit) -> 127.0.0.1:35981 | Latency: 0.04 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0174 Acc=0.9813 | 4.45s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0056 Acc=0.9913 | 3.56s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0047 Acc=0.9923 | 3.55s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0123 Acc=0.9864 | 3.18s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0060 Acc=0.9888 | 3.17s
+[Client 11] fit done | Round 79 | IPv4: 10.20.104.192 | loss=0.0060 acc=0.9888 | round_time=17.91s | avg_epoch=3.58s | weights=6012.7KB | ping=0.04ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message c54fa542-6cc9-440d-821c-a66afb8109ab
+[Client 11] [Ping] Round 79 (evaluate) -> 127.0.0.1:35981 | Latency: 0.12 ms | Status: SUCCESS
+[Client 11] evaluate | Round 79 | loss=0.3869 acc=0.9094 | ping=0.12ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: train message 8aa06354-0239-443e-a719-109b8568fb39
+[Client 11] Round 80: Fixed LR = 0.010000
+[Client 11] [Ping] Round 80 (fit) -> 127.0.0.1:35981 | Latency: 0.06 ms | Status: SUCCESS
+[Client 11] FedSLD: eps=1e-06 reduction=mean | prior=[0.1041, 0.1057, 0.1151, 0.1156, 0.089, 0.1354, 0.0876, 0.1045, 0.1432]
+  [Client] Epoch [1/5] LR=0.010000 | Loss=0.0201 Acc=0.9825 | 4.10s
+  [Client] Epoch [2/5] LR=0.010000 | Loss=0.0099 Acc=0.9896 | 3.99s
+  [Client] Epoch [3/5] LR=0.010000 | Loss=0.0343 Acc=0.9805 | 3.57s
+  [Client] Epoch [4/5] LR=0.010000 | Loss=0.0130 Acc=0.9872 | 3.34s
+  [Client] Epoch [5/5] LR=0.010000 | Loss=0.0112 Acc=0.9882 | 3.16s
+[Client 11] fit done | Round 80 | IPv4: 10.20.104.192 | loss=0.0112 acc=0.9882 | round_time=18.17s | avg_epoch=3.63s | weights=6012.7KB | ping=0.06ms
+[Client 11] Final round reached -> Packaging and returning full training history & class distribution to server.
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: evaluate message 5b2cc190-33aa-4002-8192-d070c9b4c13b
+[Client 11] [Ping] Round 80 (evaluate) -> 127.0.0.1:35981 | Latency: 0.08 ms | Status: SUCCESS
+[Client 11] Checkpoint Saved: best_model.pth (6084.3 KB)
+[Client 11] New Best Local Test Accuracy: 95.38% (Round 80) -> Saved best_model.pth
+[Client 11] evaluate | Round 80 | loss=0.1567 acc=0.9538 | ping=0.08ms
+[92mINFO [0m:      Sent reply
+[92mINFO [0m:      
+[92mINFO [0m:      Received: reconnect message 761855d0-3ea1-4fb4-bfc0-c141cd132520
+[92mINFO [0m:      Disconnect and shut down
+
+=======================================================
+[Client 11] Finalizing and saving local client artifacts...
+=======================================================
+[Client 11] Checkpoint Saved: final_model.pth (6084.5 KB)
+  Client Dir : results/simulation/pathmnist_128x128_dirichlet_0.1_fedsld_mobilenet_v3_small_3/pathmnist/dirichlet_0.1/fedsld/clients/client_11
+  Best Model : results/simulation/pathmnist_128x128_dirichlet_0.1_fedsld_mobilenet_v3_small_3/pathmnist/dirichlet_0.1/fedsld/clients/client_11/best_model.pth
+  Final Model: results/simulation/pathmnist_128x128_dirichlet_0.1_fedsld_mobilenet_v3_small_3/pathmnist/dirichlet_0.1/fedsld/clients/client_11/final_model.pth
+  Plot Curve : results/simulation/pathmnist_128x128_dirichlet_0.1_fedsld_mobilenet_v3_small_3/pathmnist/dirichlet_0.1/fedsld/clients/client_11/client_11_round_curves.png
+=======================================================
+
